@@ -28,7 +28,7 @@
     "prepublishOnly": "npm run build && npm test"
   },
   "dependencies": {
-    "ts-morph": "^28.0.0",
+    "ts-morph": "^29.1.1",
     "yaml": "^2.8.4"
   },
   "devDependencies": {
